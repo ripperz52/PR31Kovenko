@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Карточка: нейтральный серый, виден и на чёрном, и на белом -->
+    <item>
+        <shape android:shape="rectangle">
+            <size android:width="60dp" android:height="60dp"/>
+            <solid android:color="#FF757575"/>
+            <corners android:radius="8dp"/>
+            <stroke android:width="2dp" android:color="#FFBDBDBD"/>
+        </shape>
+    </item>
+
+    <!-- Маленькое белое «окошко» по центру -->
+    <item android:gravity="center">
+        <shape android:shape="rectangle">
+            <size android:width="20dp" android:height="20dp"/>
+            <solid android:color="#FFFFFFFF"/>
+            <corners android:radius="4dp"/>
+        </shape>
+    </item>
+</layer-list>
