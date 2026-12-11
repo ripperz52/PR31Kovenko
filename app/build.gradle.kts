@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.pr31_levenec"
+    namespace = "com.example.pr31kovenko"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.example.pr31_levenec"
+        applicationId = "com.example.pr31kovenko"
         minSdk = 29
         targetSdk = 36
         versionCode = 1

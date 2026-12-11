@@ -1,8 +1,8 @@
-package com.example.pr31_levenec;
+package com.example.pr31kovenko;
 
 import android.content.Intent;
 import android.os.Bundle;
-import android.widget.Button;
+
 import androidx.appcompat.app.AppCompatActivity;
 
 public class StartActivity extends AppCompatActivity {

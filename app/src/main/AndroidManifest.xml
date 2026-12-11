@@ -7,7 +7,7 @@
         android:icon="@mipmap/ic_launcher"
         android:label="Memory"
         android:supportsRtl="true"
-        android:theme="@style/Theme.Pr31_Levenec">
+        android:theme="@style/Theme.PR31Kovenko">
 
         <activity android:name=".StartActivity" android:exported="true">
             <intent-filter>

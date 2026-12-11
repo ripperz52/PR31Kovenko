@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Pr31_Levenec"
+rootProject.name = "PR31Kovenko"
 include(":app")
